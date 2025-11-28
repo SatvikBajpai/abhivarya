@@ -1,0 +1,4 @@
+**/__pycache__/
+data/
+state_dicts/
+saved_tensors/
